@@ -1,0 +1,7 @@
+__pycache__/
+*.o
+*.elf
+*.bin
+!host/tests/data/*.elf
+/test/unit/test_core
+/test/unit/vtarget
